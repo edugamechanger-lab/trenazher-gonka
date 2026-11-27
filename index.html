@@ -190,7 +190,7 @@ footer{padding:28px 0 48px;font-size:15px;opacity:.7;text-align:center}
     <div class="tg">
       <h2>Хотите больше таких игр для уроков?</h2>
       <p>В моем Телеграм-канале «Креативный переворот в учительской» разбираю, как делать с ИИ игры, тренажеры и интерактивы для уроков. И делюсь новыми метапромптами.</p>
-      <a class="btn" href="https://t.me/+Jm8LBGN5n2A2MTQy" target="_blank" rel="noopener">Перейти в Телеграм</a>
+      <a class="btn" data-tg href="https://t.me/+Jm8LBGN5n2A2MTQy" target="_blank" rel="noopener">Перейти в Телеграм</a>
     </div>
   </div>
 </section>
@@ -1076,6 +1076,18 @@ footer{padding:28px 0 48px;font-size:15px;opacity:.7;text-align:center}
     } else { fallback(); }
   });
 })();
+</script>
+<script>
+  var TG_LINKS = {
+    insta: 'https://t.me/+Jm8LBGN5n2A2MTQy',
+    tiktok: 'https://t.me/+rypK451Ikv43OTYy',
+    youtube: 'https://t.me/+R69JxIiZDXk5MzQy'
+  };
+  (function(){
+    var from = (new URLSearchParams(location.search).get('from') || '').toLowerCase();
+    if (!TG_LINKS[from]) return;
+    document.querySelectorAll('a[data-tg]').forEach(function(a){ a.href = TG_LINKS[from]; });
+  })();
 </script>
 </body>
 </html>
